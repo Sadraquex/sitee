@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dede • Links</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: radial-gradient(circle at top, #020617, #000);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      color: white;
+    }
+
+    .container {
+      background: rgba(2,6,23,0.9);
+      padding: 34px;
+      border-radius: 24px;
+      width: 360px;
+      text-align: center;
+      box-shadow:
+        0 0 25px rgba(56,189,248,0.25),
+        0 0 60px rgba(56,189,248,0.15);
+      border: 1px solid rgba(56,189,248,0.3);
+      transform: scale(1.1);
+    }
+
+    .profile {
+      width: 115px;
+      height: 115px;
+      border-radius: 50%;
+      margin-bottom: 18px;
+      border: 3px solid #38bdf8;
+      box-shadow: 0 0 25px #38bdf8;
+    }
+
+    h1 {
+      margin: 12px 0 6px;
+      font-size: 28px;
+      letter-spacing: 1px;
+      text-shadow: 0 0 10px #38bdf8;
+    }
+
+    p {
+      font-size: 15px;
+      color: #cbd5f5;
+      margin-bottom: 28px;
+    }
+
+    .link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 15px 0;
+      padding: 16px 18px;
+      border-radius: 18px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.25s;
+    }
+
+    .link::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(120deg, transparent, rgba(255,255,255,0.25), transparent);
+      transform: translateX(-100%);
+    }
+
+    .link:hover::before {
+      animation: shine 1s;
+    }
+
+    .link:hover {
+      transform: scale(1.06);
+    }
+
+    @keyframes shine {
+      to { transform: translateX(100%); }
+    }
+
+    .link img {
+      width: 22px;
+      height: 22px;
+      filter: drop-shadow(0 0 6px currentColor);
+    }
+
+    .link span {
+      flex: 1;
+      text-align: center;
+    }
+
+    .kick {
+      background: #00e701;
+      color: #000;
+      box-shadow: 0 0 18px #00e701;
+    }
+
+    .twitch {
+      background: #9146ff;
+      color: #fff;
+      box-shadow: 0 0 18px #9146ff;
+    }
+
+    .tiktok {
+      background: #000;
+      color: #fff;
+      box-shadow: 0 0 18px #00f2ea;
+    }
+
+    .instagram {
+      background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+      color: #fff;
+      box-shadow: 0 0 18px #dd2a7b;
+    }
+
+    .twitter {
+      background: #020617;
+      border: 2px solid #38bdf8;
+      color: #38bdf8;
+      box-shadow: 0 0 18px #38bdf8;
+    }
+
+    .youtube {
+      background: #ff0000;
+      color: #fff;
+      box-shadow: 0 0 18px #ff0000;
+    }
+
+    @media (max-width: 420px) {
+      .container {
+        width: 92%;
+        transform: scale(1.05);
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <img class="profile" src="https://files.kick.com/images/user/62757360/profile_image/conversion/3335f15b-6186-45f0-bfc5-52ef12af0965-fullsize.webp" alt="Foto de perfil">
+
+    <h1>DEDE</h1>
+    <p>Streamer • Criador de Conteúdo</p>
+
+    <a class="link kick" href="https://kick.com/" target="_blank">
+      <img src="https://cdn.simpleicons.org/kick/000000">
+      <span>Kick</span>
+    </a>
+
+    <a class="link twitch" href="https://www.twitch.tv/dede" target="_blank">
+      <img src="https://cdn.simpleicons.org/twitch/ffffff">
+      <span>Twitch</span>
+    </a>
+
+    <a class="link tiktok" href="https://www.tiktok.com/@cortesdedepjl" target="_blank">
+      <img src="https://cdn.simpleicons.org/tiktok/ffffff">
+      <span>TikTok</span>
+    </a>
+
+    <a class="link instagram" href="https://www.instagram.com/andremotasm/" target="_blank">
+      <img src="https://cdn.simpleicons.org/instagram/ffffff">
+      <span>Instagram</span>
+    </a>
+
+    <a class="link twitter" href="https://x.com/DedePJL_" target="_blank">
+      <img src="https://cdn.simpleicons.org/x/38bdf8">
+      <span>X (Twitter)</span>
+    </a>
+
+    <a class="link youtube" href="https://www.youtube.com/@LivesDede" target="_blank">
+      <img src="https://cdn.simpleicons.org/youtube/ffffff">
+      <span>YouTube</span>
+    </a>
+  </div>
+
+</body>
+</html>
